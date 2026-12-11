@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Laws - NyayaPath</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero small"><div>
+  <h1 class="reveal">Old section number? Find the new one.</h1>
+  <p class="reveal" style="--i:2">Since 1 July 2024 the IPC, CrPC and Evidence Act were replaced by the BNS, BNSS and BSA.</p>
+</div></header>
+
+<section>
+  <h2>Section finder</h2>
+  <label for="search">Type a section number or an offence, for example 420 or theft</label>
+  <input type="search" id="search" placeholder="Search here">
+  <p id="found" style="margin:12px 0"></p>
+  <div class="scroll"><table>
+    <thead><tr><th>Old law and section</th><th>Topic</th><th>New law and section</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <div class="note">Check the official text on indiacode.nic.in before you rely on a section.</div>
+</section>
+
+<div class="next"><section>
+  <h2>What next?</h2>
+  <a href="fir-guide.html">File an FIR</a>
+  <a href="complaint-letter.html">Write a complaint letter</a>
+</section></div>
+
+<script src="js/layout.js"></script>
+<script src="js/scroll-effects.js"></script>
+<script src="js/laws-search.js"></script>
+</body>
+</html>

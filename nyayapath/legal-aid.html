@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal Aid - NyayaPath</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero small"><div>
+  <h1 class="reveal">Can you get a lawyer for free?</h1>
+  <p class="reveal" style="--i:2">Tick everything that applies to you and check.</p>
+</div></header>
+
+<section>
+  <h2>Eligibility checker</h2>
+  <form id="aid-form">
+    <label class="check"><input type="checkbox"> I belong to a Scheduled Caste or Scheduled Tribe</label>
+    <label class="check"><input type="checkbox"> I am a woman or a child</label>
+    <label class="check"><input type="checkbox"> I have a disability</label>
+    <label class="check"><input type="checkbox"> I am in police or judicial custody</label>
+    <label class="check"><input type="checkbox"> I am a victim of trafficking, forced labour, a mass disaster or a caste atrocity</label>
+    <label class="check"><input type="checkbox"> I work as an industrial workman</label>
+    <label class="check"><input type="checkbox"> My yearly income is below my state's limit for legal aid</label>
+    <button class="btn" type="submit">Check eligibility</button>
+  </form>
+  <div class="result" id="result"></div>
+  <div class="note">The income limit differs by state, and the legal services authority makes the final decision. This tool is only a guide.</div>
+</section>
+
+<div class="next"><section>
+  <h2>What next?</h2>
+  <a href="fir-guide.html">FIR guide</a>
+  <a href="resources.html">Helplines and who to contact</a>
+</section></div>
+
+<script src="js/layout.js"></script>
+<script src="js/scroll-effects.js"></script>
+<script src="js/legal-aid.js"></script>
+</body>
+</html>

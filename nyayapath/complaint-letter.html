@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complaint Letter - NyayaPath</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero small"><div>
+  <h1 class="reveal">Police refused your FIR? Write to the Superintendent of Police.</h1>
+  <p class="reveal" style="--i:2">Fill in the form and get a ready letter to print or copy.</p>
+</div></header>
+
+<section>
+  <h2>Letter details</h2>
+  <form id="letter-form">
+    <label for="name">Your full name</label><input type="text" id="name" required>
+    <label for="phone">Phone number</label><input type="text" id="phone" required>
+    <label for="address">Your address</label><input type="text" id="address" required>
+    <label for="district">District of the Superintendent of Police</label><input type="text" id="district" required>
+    <label for="ps">Police station that refused</label><input type="text" id="ps" required>
+    <label for="incident">Date of the incident</label><input type="text" id="incident" placeholder="for example 5 December 2026" required>
+    <label for="refused">Date the police refused</label><input type="text" id="refused" placeholder="for example 6 December 2026" required>
+    <label for="details">What happened</label><textarea id="details" rows="5" required></textarea>
+    <button class="btn" type="submit">Make my letter</button>
+  </form>
+</section>
+
+<section class="result" id="output">
+  <pre class="letter" id="letter"></pre>
+  <button class="btn sm noprint" id="copy">Copy</button>
+  <button class="btn sm noprint" id="print">Print</button>
+</section>
+
+<div class="next"><section>
+  <h2>What next?</h2>
+  <a href="fir-guide.html">Back to the FIR guide</a>
+  <a href="resources.html">Documents to attach</a>
+</section></div>
+
+<script src="js/layout.js"></script>
+<script src="js/scroll-effects.js"></script>
+<script src="js/letter.js"></script>
+</body>
+</html>
